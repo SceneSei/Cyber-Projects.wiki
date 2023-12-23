@@ -1,1 +1,1 @@
-I am trying to learn what its like to be in the cybersecurity field this home lab will help me get an understanding on a process of configuring, optimizing, and securing an I.T infrastructure looks like
+I am trying to learn what its like to be in the cybersecurity field this home lab will help me get an understanding on a process of configuring, optimizing, and securing an I.T infrastructure looks like. I will be going step by step explaining what am i doing and how i am doing it. This will help me get a better understanding as ton what is going on. 
