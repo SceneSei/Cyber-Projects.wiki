@@ -1,0 +1,1 @@
+I am trying to learn what its like to be in the cybersecurity field this home lab will help me get an understanding on a process of configuring, optimizing, and securing an I.T infrastructure looks like
